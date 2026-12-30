@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="uz-Cyrl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Хамидулло Хасанов | Ўсимликлар генетик ресурслари</title>
+<meta name="description" content="Хамидулло Мухторович Хасанов, Қишлоқ хўжалиги экинлари Миллий генбанки мудири. Khamidullo M. Khasanov, Head of the National Genebank of Agricultural Crops, Uzbekistan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600&family=Noto+Serif:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* ===== РАНГЛАР: сайт рангини шу ердан ўзгартиринг ===== */
+:root {
+  --paper: #f6f8f4;
+  --card: #ffffff;
+  --ink: #17291f;
+  --muted: #54655b;
+  --line: #cbd5cc;
+  --accent: #8a1f3d;
+  --serif: "Noto Serif", Georgia, "Times New Roman", serif;
+  --sans: "Noto Sans", "Segoe UI", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 1.0625rem/1.65 var(--sans);
+}
+.wrap { width: min(62rem, 100% - 2.5rem); margin-inline: auto; }
+a { color: var(--accent); text-underline-offset: .2em; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.2; text-wrap: balance; }
+p { margin: 0 0 1rem; max-width: 65ch; }
+
+/* Тил алмаштириш: танланмаган тил яширилади */
+html[lang="uz-Cyrl"] :is(.en, .ru), html[lang="en"] :is(.uz, .ru), html[lang="ru"] :is(.uz, .en) { display: none; }
+
+/* ===== Юқори меню ===== */
+header { position: sticky; top: 0; z-index: 1; background: var(--paper); border-bottom: 1px solid var(--line); }
+.bar { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1.5rem; padding-block: .75rem; }
+nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin-right: auto; }
+nav a { color: var(--ink); text-decoration: none; padding-block: .25rem; }
+nav a:hover { color: var(--accent); text-decoration: underline; }
+.lang button {
+  font: 600 .9rem var(--sans); color: var(--muted); background: none;
+  border: 0; border-bottom: 2px solid transparent; padding: .4rem .5rem; cursor: pointer;
+}
+.lang button[aria-pressed="true"] { color: var(--ink); border-color: var(--accent); }
+
+/* ===== Бош қисм ===== */
+.hero { display: grid; grid-template-columns: 1fr 15rem; gap: 3rem; padding-block: 4.5rem; align-items: start; }
+.hero h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); margin: 0 0 1rem; }
+.role { font-size: 1.15rem; color: var(--muted); margin-bottom: 1.75rem; }
+.lead { font-family: var(--serif); font-size: 1.2rem; }
+.photo { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
+div.photo {
+  display: grid; place-items: center; background: var(--ink); color: var(--paper);
+  font: 600 3.5rem var(--serif);
+}
+
+/* ===== Бўлимлар ===== */
+section { border-top: 1px solid var(--line); padding-block: 3rem; }
+section h2 { font-size: 1.75rem; margin: 0 0 1.75rem; }
+
+.crops { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+.crop { background: var(--card); border: 1px solid var(--line); padding: 1.5rem; }
+.crop h3 { font-size: 1.25rem; margin: 0; }
+.crop p { margin: 0; }
+.crop h3 + p { margin-top: .9rem; }
+
+.rows { list-style: none; margin: 0; padding: 0; }
+.rows li { display: grid; grid-template-columns: 8.5rem 1fr; gap: 1.5rem; padding-block: 1rem; border-bottom: 1px solid var(--line); }
+.rows li:first-child { padding-top: 0; }
+.rows li:last-child { border-bottom: 0; }
+.rows p { margin: 0; }
+.year { color: var(--muted); font-variant-numeric: tabular-nums; }
+.sub { font-size: 1.15rem; margin: 2rem 0 1rem; }
+section h2 + .sub { margin-top: 0; }
+
+footer { border-top: 1px solid var(--line); padding-block: 1.5rem 2.5rem; color: var(--muted); font-size: .95rem; }
+
+.facts { display: flex; flex-wrap: wrap; gap: 1rem 3rem; margin: 2rem 0 0; }
+.facts div { display: flex; flex-direction: column-reverse; }
+.facts dt { color: var(--muted); font-size: .95rem; }
+.facts dd { margin: 0; font: 600 1.7rem var(--serif); }
+.rows p, .rows a { overflow-wrap: anywhere; }
+
+/* ===== Телефон ===== */
+@media (max-width: 46rem) {
+  .hero { grid-template-columns: 1fr; gap: 2rem; padding-block: 2.5rem; }
+  .photo { width: 11rem; }
+  .crops { grid-template-columns: 1fr; }
+  .rows li { grid-template-columns: 1fr; gap: .2rem; }
+  header { position: static; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media print { header { display: none; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <nav>
+      <a href="#research"><span class="uz">Тадқиқотлар</span><span class="en">Research</span><span class="ru" lang="ru">Исследования</span></a>
+      <a href="#cultivars"><span class="uz">Навлар</span><span class="en">Cultivars</span><span class="ru" lang="ru">Сорта</span></a>
+      <a href="#publications"><span class="uz">Нашрлар</span><span class="en">Publications</span><span class="ru" lang="ru">Публикации</span></a>
+      <a href="#cv"><span class="uz">Таржимаи ҳол</span><span class="en">CV</span><span class="ru" lang="ru">Биография</span></a>
+      <a href="#contact"><span class="uz">Алоқа</span><span class="en">Contact</span><span class="ru" lang="ru">Контакты</span></a>
+    </nav>
+    <div class="lang">
+      <button type="button" data-lang="uz-Cyrl" aria-pressed="true">Ўзбекча</button>
+      <button type="button" data-lang="en" aria-pressed="false" lang="en">English</button>
+      <button type="button" data-lang="ru" aria-pressed="false" lang="ru">Русский</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ===== БОШ ҚИСМ ===== -->
+  <div class="hero">
+    <div>
+      <h1><span class="uz">Хамидулло Хасанов</span><span class="en">Khamidullo Khasanov</span><span class="ru" lang="ru">Хамидулло Хасанов</span></h1>
+      <p class="role"><span class="uz">Қишлоқ хўжалиги экинлари Миллий генбанки мудири, Ўсимликлар генетик ресурслари илмий-тадқиқот институти</span><span class="en">Head of the National Genebank of Agricultural Crops, Research Institute of Plant Genetic Resources, Uzbekistan</span><span class="ru" lang="ru">Заведующий Национальным генбанком сельскохозяйственных культур, Научно-исследовательский институт генетических ресурсов растений, Узбекистан</span></p>
+      <p class="lead"><span class="uz">Илмий фаолиятим қишлоқ хўжалиги экинлари генетик ресурсларини тўплаш, сақлаш, ўрганиш ва улардан селекцияда фойдаланишга қаратилган.</span><span class="en">My work focuses on collecting, conserving and studying crop genetic resources and on their use in breeding.</span><span class="ru" lang="ru">Моя научная работа посвящена сбору, сохранению и изучению генетических ресурсов сельскохозяйственных культур и их использованию в селекции.</span></p>
+      <dl class="facts">
+        <div><dt><span class="uz">илмий экспедиция</span><span class="en">scientific expeditions</span><span class="ru" lang="ru">научных экспедиций</span></dt><dd>30+</dd></div>
+        <div><dt><span class="uz">генбанкка топширилган намуна</span><span class="en">accessions added to the genebank</span><span class="ru" lang="ru">образцов передано в генбанк</span></dt><dd>1000+</dd></div>
+        <div><dt><span class="uz">илмий нашр</span><span class="en">publications</span><span class="ru" lang="ru">научных публикаций</span></dt><dd>100+</dd></div>
+      </dl>
+    </div>
+    <!-- РАСМ: photo.jpg номли файлни index.html ёнига қўйсангиз, расм ўзи чиқади -->
+    <div class="photo" id="initials" hidden aria-hidden="true"><span class="uz">ХХ</span><span class="en">KK</span><span class="ru">ХХ</span></div>
+    <img class="photo" src="photo.jpg" alt="Хамидулло Хасанов" onerror="this.remove(); var d = document.getElementById('initials'); d.hidden = false;">
+  </div>
+
+  <!-- ===== ТАДҚИҚОТЛАР ===== -->
+  <section id="research">
+    <h2><span class="uz">Тадқиқот йўналишлари</span><span class="en">Research areas</span><span class="ru" lang="ru">Направления исследований</span></h2>
+    <div class="crops">
+      <article class="crop">
+        <h3><span class="uz">Экспедициялар ва намуналар йиғиш</span><span class="en">Expeditions and collecting</span><span class="ru" lang="ru">Экспедиции и сбор образцов</span></h3>
+        <p><span class="uz">Ўсимликлар генетик ресурсларини (ЎГР) илмий экспедициялар орқали йиғиш: қадимий маҳаллий навлар, маҳаллий популяциялар ва маданий экинларнинг ёввойи аждодлари.</span><span class="en">Collecting plant genetic resources (PGR) through scientific expeditions: old local varieties, landraces and crop wild relatives.</span><span class="ru" lang="ru">Сбор генетических ресурсов растений (ГРР) в научных экспедициях: старинные местные сорта, местные популяции и дикие сородичи культурных растений.</span></p>
+      </article>
+      <article class="crop">
+        <h3><span class="uz">Узоқ ва ўрта муддатли сақлаш</span><span class="en">Long- and medium-term conservation</span><span class="ru" lang="ru">Долгосрочное и среднесрочное хранение</span></h3>
+        <p><span class="uz">Уруғ намуналарини генбанкда узоқ ва ўрта муддатли сақлаш, уларнинг унувчанлигини назорат қилиш ва репродукциясини янгилаш.</span><span class="en">Long- and medium-term storage of seed accessions in the genebank, viability monitoring and regeneration.</span><span class="ru" lang="ru">Долгосрочное и среднесрочное хранение семенных образцов в генбанке, контроль всхожести и обновление репродукции.</span></p>
+      </article>
+      <article class="crop">
+        <h3><span class="uz"><i>In vitro</i> ва криосақлаш</span><span class="en"><i>In vitro</i> conservation and cryopreservation</span><span class="ru" lang="ru">Хранение <i>in vitro</i> и криоконсервация</span></h3>
+        <p><span class="uz">Вегетатив кўпаядиган ва уруғи орқали сақлаш қийин бўлган экинлар генетик ресурсларини <i>in vitro</i> усулида сақлаш. Криосақлашни 2027 йил мартидан йўлга қўйиш режалаштирилган.</span><span class="en"><i>In vitro</i> conservation of the genetic resources of vegetatively propagated crops and crops that are difficult to conserve as seed. Cryopreservation is planned to start in March 2027.</span><span class="ru" lang="ru">Хранение <i>in vitro</i> генетических ресурсов вегетативно размножаемых культур и культур, трудно сохраняемых семенами. Криоконсервацию планируется начать с марта 2027 года.</span></p>
+      </article>
+      <article class="crop">
+        <h3><span class="uz">Дала генбанки</span><span class="en">Field genebank</span><span class="ru" lang="ru">Полевой генбанк</span></h3>
+        <p><span class="uz">Мевали экинлар, узум ва бошқа кўп йиллик ўсимликлар коллекцияларини тирик ҳолда, дала шароитида сақлаш.</span><span class="en">Conservation of living collections of fruit crops, grapevine and other perennial plants under field conditions.</span><span class="ru" lang="ru">Сохранение живых коллекций плодовых культур, винограда и других многолетних растений в полевых условиях.</span></p>
+      </article>
+      <article class="crop">
+        <h3><span class="uz">Ўрганиш ва ҳужжатлаштириш</span><span class="en">Evaluation and documentation</span><span class="ru" lang="ru">Изучение и документирование</span></h3>
+        <p><span class="uz">Намуналарнинг морфобиологик ва қимматли хўжалик белгиларини баҳолаш, селекция учун бирламчи манбаларни ажратиш, коллекция маълумотларини ҳужжатлаштириш.</span><span class="en">Evaluation of the morphobiological and agronomic traits of accessions, identification of source material for breeding, and documentation of collection data.</span><span class="ru" lang="ru">Оценка морфобиологических и хозяйственно ценных признаков образцов, выделение исходного материала для селекции, документирование данных коллекций.</span></p>
+      </article>
+      <article class="crop">
+        <h3><span class="uz">Мевачилик ва узумчилик</span><span class="en">Fruit growing and viticulture</span><span class="ru" lang="ru">Плодоводство и виноградарство</span></h3>
+        <p><span class="uz">Мевали экинлар ва узум генетик ресурсларини ўрганиш, кўпайтириш ва улардан селекцияда фойдаланиш. Диссертация тадқиқотим объекти: япон мушмуласи (<i>Eriobotrya japonica</i>).</span><span class="en">Study, propagation and use in breeding of fruit crop and grapevine genetic resources. The subject of my dissertation research is loquat (<i>Eriobotrya japonica</i>).</span><span class="ru" lang="ru">Изучение, размножение и использование в селекции генетических ресурсов плодовых культур и винограда. Объект моего диссертационного исследования: мушмула японская (<i>Eriobotrya japonica</i>).</span></p>
+      </article>
+      <article class="crop">
+        <h3><span class="uz">Бирламчи уруғчилик</span><span class="en">Primary seed production</span><span class="ru" lang="ru">Первичное семеноводство</span></h3>
+        <p><span class="uz">Навларнинг софлиги ва типиклигини сақлаган ҳолда бирламчи уруғлик материалини етиштириш ва кўпайтириш.</span><span class="en">Production and multiplication of primary seed material while maintaining varietal purity and trueness to type.</span><span class="ru" lang="ru">Производство и размножение первичного семенного материала с сохранением чистоты и типичности сортов.</span></p>
+      </article>
+      <article class="crop">
+        <h3><span class="uz">ЎГР бўйича бошқа тадқиқотлар</span><span class="en">Other PGR research</span><span class="ru" lang="ru">Другие исследования ГРР</span></h3>
+        <p><span class="uz">Генетик ресурслар билан боғлиқ бошқа илмий ишлар, жумладан, каноп, жут ва бошқа экинлар коллекцияларини таҳлил қилиш ва улардан фойдаланиш.</span><span class="en">Other research on genetic resources, including the analysis and use of collections of kenaf, jute and other crops.</span><span class="ru" lang="ru">Другие научные работы по генетическим ресурсам, включая анализ и использование коллекций кенафа, джута и других культур.</span></p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== НАВЛАР ===== -->
+  <section id="cultivars">
+    <h2><span class="uz">Яратилган навлар</span><span class="en">Cultivars developed</span><span class="ru" lang="ru">Созданные сорта</span></h2>
+    <h3 class="sub"><span class="uz">Патентланган навлар</span><span class="en">Patented cultivars</span><span class="ru" lang="ru">Запатентованные сорта</span></h3>
+    <ul class="rows">
+      <li>
+        <span class="year">22.11.2022</span>
+        <p><span class="uz"><strong>«Ягона»</strong>, япон мушмуласи (<i>Eriobotrya japonica</i>). Патент № NAP 00417. Муаллифлар: Арзуманов А.Ш., Хасанов Х.М., Аманов А.А., Абдумухторов С.Х.</span><span class="en"><strong>‘Yagona’</strong>, loquat (<i>Eriobotrya japonica</i>). Patent No. NAP 00417. Breeders: Arzumanov A.Sh., Khasanov Kh.M., Amanov A.A., Abdumukhtorov S.Kh.</span><span class="ru" lang="ru"><strong>«Ягона»</strong>, мушмула японская (<i>Eriobotrya japonica</i>). Патент № NAP 00417. Авторы: Арзуманов А.Ш., Хасанов Х.М., Аманов А.А., Абдумухторов С.Х.</span></p>
+      </li>
+      <li>
+        <span class="year">11.11.2022</span>
+        <p><span class="uz"><strong>«Барака»</strong>, узум (<i>Vitis vinifera</i>). Ўртача муддатда пишади, ғужуми думалоқ, кўк-қора, боши ўртача зичликда. Патент № NAP 00413. Муаллифлар: Арзуманов А.Ш., Арзуманов В.А., Хасанов Х.М., Аманов А.А., Абдумухторов С.Х.</span><span class="en"><strong>‘Baraka’</strong>, grapevine (<i>Vitis vinifera</i>). Mid-season ripening; round, blue-black berries; medium-dense bunch. Patent No. NAP 00413. Breeders: Arzumanov A.Sh., Arzumanov V.A., Khasanov Kh.M., Amanov A.A., Abdumukhtorov S.Kh.</span><span class="ru" lang="ru"><strong>«Барака»</strong>, виноград (<i>Vitis vinifera</i>). Средний срок созревания, ягода округлая, сине-чёрная, гроздь средней плотности. Патент № NAP 00413. Авторы: Арзуманов А.Ш., Арзуманов В.А., Хасанов Х.М., Аманов А.А., Абдумухторов С.Х.</span></p>
+      </li>
+      <li>
+        <span class="year">11.11.2022</span>
+        <p><span class="uz"><strong>«Файз»</strong>, узум (<i>Vitis vinifera</i>). Ўртача муддатда пишади, ғужуми думалоқ, кўк-қора, боши сийрак. Патент № NAP 00414. Муаллифлар: Арзуманов А.Ш., Арзуманов В.А., Хасанов Х.М., Аманов А.А., Абдумухторов С.Х.</span><span class="en"><strong>‘Fayz’</strong>, grapevine (<i>Vitis vinifera</i>). Mid-season ripening; round, blue-black berries; loose bunch. Patent No. NAP 00414. Breeders: Arzumanov A.Sh., Arzumanov V.A., Khasanov Kh.M., Amanov A.A., Abdumukhtorov S.Kh.</span><span class="ru" lang="ru"><strong>«Файз»</strong>, виноград (<i>Vitis vinifera</i>). Средний срок созревания, ягода округлая, сине-чёрная, гроздь рыхлая. Патент № NAP 00414. Авторы: Арзуманов А.Ш., Арзуманов В.А., Хасанов Х.М., Аманов А.А., Абдумухторов С.Х.</span></p>
+      </li>
+    </ul>
+    <p style="margin-top:1.5rem"><span class="uz">Патент эгаси: Ўсимликлар генетик ресурслари илмий-тадқиқот институти. Саналар: Ўзбекистон Республикаси Ўсимлик навлари давлат реестрида рўйхатдан ўтказилган кун.</span><span class="en">Patent holder: Research Institute of Plant Genetic Resources. Dates are those of registration in the State Register of Plant Varieties of the Republic of Uzbekistan.</span><span class="ru" lang="ru">Патентообладатель: Научно-исследовательский институт генетических ресурсов растений. Указаны даты регистрации в Государственном реестре сортов растений Республики Узбекистан.</span></p>
+    <h3 class="sub"><span class="uz">Давлат реестрига киритилган навлар</span><span class="en">Cultivars entered in the State Register</span><span class="ru" lang="ru">Сорта, включённые в Государственный реестр</span></h3>
+    <ul class="rows">
+      <li>
+        <span class="year">26.01.2004</span>
+        <p><span class="uz"><strong>«Ярхи»</strong>, олхўри. Гувоҳнома № 176. Муаллифлар: Байметов К.И., Монахов Г.В., Хасанов Х.М.</span><span class="en"><strong>‘Yarkhi’</strong>, plum. Certificate No. 176. Breeders: Baymetov K.I., Monakhov G.V., Khasanov Kh.M.</span><span class="ru" lang="ru"><strong>«Ярхи»</strong>, слива. Свидетельство № 176. Авторы: Байметов К.И., Монахов Г.В., Хасанов Х.М.</span></p>
+      </li>
+      <li>
+        <span class="year">26.01.2004</span>
+        <p><span class="uz"><strong>«Майсара»</strong>, тоғолча (<i>Prunus cerasifera</i>). Гувоҳнома № 177. Муаллифлар: Байметов К.И., Монахов Г.В., Хасанов Х.М.</span><span class="en"><strong>‘Maysara’</strong>, cherry plum (<i>Prunus cerasifera</i>). Certificate No. 177. Breeders: Baymetov K.I., Monakhov G.V., Khasanov Kh.M.</span><span class="ru" lang="ru"><strong>«Майсара»</strong>, алыча (<i>Prunus cerasifera</i>). Свидетельство № 177. Авторы: Байметов К.И., Монахов Г.В., Хасанов Х.М.</span></p>
+      </li>
+      <li>
+        <span class="year">26.01.2004</span>
+        <p><span class="uz"><strong>«Мухтор»</strong>, тоғолча (<i>Prunus cerasifera</i>). Гувоҳнома № 178. Муаллифлар: Байметов К.И., Монахов Г.В., Хасанов Х.М.</span><span class="en"><strong>‘Mukhtor’</strong>, cherry plum (<i>Prunus cerasifera</i>). Certificate No. 178. Breeders: Baymetov K.I., Monakhov G.V., Khasanov Kh.M.</span><span class="ru" lang="ru"><strong>«Мухтор»</strong>, алыча (<i>Prunus cerasifera</i>). Свидетельство № 178. Авторы: Байметов К.И., Монахов Г.В., Хасанов Х.М.</span></p>
+      </li>
+      <li>
+        <span class="year">26.01.2004</span>
+        <p><span class="uz"><strong>«Ҳосилот»</strong>, тоғолча (<i>Prunus cerasifera</i>). Гувоҳнома № 179. Муаллифлар: Байметов К.И., Хасанов Х.М., Монахов Г.В.</span><span class="en"><strong>‘Hosilot’</strong>, cherry plum (<i>Prunus cerasifera</i>). Certificate No. 179. Breeders: Baymetov K.I., Khasanov Kh.M., Monakhov G.V.</span><span class="ru" lang="ru"><strong>«Хосилот»</strong>, алыча (<i>Prunus cerasifera</i>). Свидетельство № 179. Авторы: Байметов К.И., Хасанов Х.М., Монахов Г.В.</span></p>
+      </li>
+    </ul>
+    <p style="margin-top:1.5rem"><span class="uz">Гувоҳномалар Қишлоқ хўжалик экинлари навларини синаш давлат комиссиясининг 2003 йилги 1-сон қарори асосида Ўзбекистон ўсимликшунослик илмий-тадқиқот институтига берилган. Саналар: гувоҳнома берилган кун.</span><span class="en">Certificates were issued to the Uzbek Research Institute of Plant Industry under Decision No. 1 (2003) of the State Commission for Variety Testing of Agricultural Crops. Dates are those of issue.</span><span class="ru" lang="ru">Свидетельства выданы Узбекскому научно-исследовательскому институту растениеводства на основании решения № 1 (2003 г.) Государственной комиссии по сортоиспытанию сельскохозяйственных культур. Указаны даты выдачи.</span></p>
+  </section>
+
+  <!-- ===== НАШРЛАР: янги мақола учун битта <li>...</li> ни нусхаланг ===== -->
+  <section id="publications">
+    <h2><span class="uz">Танланган нашрлар</span><span class="en">Selected publications</span><span class="ru" lang="ru">Избранные публикации</span></h2>
+    <ul class="rows">
+      <li>
+        <span class="year">2026</span>
+        <p>Khasanov Kh. Combined effects of microclimate regimes and rhizogenesis stimulants on the regeneration capacity of Japanese loquat (<i>Eriobotrya japonica</i> Lindl.) cuttings under Uzbekistan conditions. <cite>Science and Innovation</cite>. <a href="https://doi.org/10.67620/sai.510a0014">10.67620/sai.510a0014</a></p>
+      </li>
+      <li>
+        <span class="year">2026</span>
+        <p>Khasanov Kh.M. Oʻzbekiston sharoitida yapon mushmulasini (<i>Eriobotrya japonica</i> Lindl.) «Yagona» navini yashil qalamchalaridan koʻpaytirishda rizogenez stimulyatorlarining samaradorligi. <cite>Agrobusiness, Science and Technology</cite>. <a href="https://doi.org/10.68372/kr0cpf44">10.68372/kr0cpf44</a></p>
+      </li>
+      <li>
+        <span class="year">2026</span>
+        <p>Зияев З.М., Саримсаков М.М., Хасанов Х.М. Agrobiological foundations of sorghum cultivation. <cite>Bulletin Dulaty University</cite>. <a href="https://doi.org/10.55956/ITGZ1991">10.55956/ITGZ1991</a></p>
+      </li>
+      <li>
+        <span class="year">2026</span>
+        <p>Халмирзаев Д., Мамедов Н., Хасанов Х. Ўзбекистонда Тянь-Шань олчаси (<i>Cerasus tianschanica</i> Pojark.) ва унинг селекцион-амалий аҳамияти. <cite>Oʻzbekiston qishloq va suv xoʻjaligi</cite>. <a href="https://doi.org/10.67048/qxju2026qxiss10m1081">10.67048/qxju2026qxiss10m1081</a></p>
+      </li>
+      <li>
+        <span class="year">2026</span>
+        <p>Sarimsakov M.M., Ziyayev Z.M., Khasanov Kh.M. Morphobiological characteristics of wheat (<i>Triticum aestivum</i> L.) genetic resources and their breeding significance. <cite>Bulletin Dulaty University</cite>. <a href="https://doi.org/10.55956/WUPG7269">10.55956/WUPG7269</a></p>
+      </li>
+      <li>
+        <span class="year">2026</span>
+        <p>Хасанов Х.М., Абдумухторов С.Х. Ўзбекистон шароитида япон мушмуласи (<i>Eriobotrya japonica</i> L.) намуналарининг маҳсулдорлик кўрсаткичлари ва селекцион истиқболлари. <a href="https://doi.org/10.5281/zenodo.18288619">10.5281/zenodo.18288619</a></p>
+      </li>
+      <li>
+        <span class="year">2025</span>
+        <p>Khasanov Kh.M. Kenaf (<i>Hibiscus cannabinus</i> L.) genetic resources conserved in the National Genebank of Uzbekistan and their utilization. <cite>Science and Innovation</cite>. <a href="https://doi.org/10.5281/zenodo.17218349">10.5281/zenodo.17218349</a></p>
+      </li>
+      <li>
+        <span class="year">2025</span>
+        <p>Khasanov Kh.M. National Gene Bank of agricultural crops of Uzbekistan: conservation, prospects, and efficient use. <cite>Science and Innovation</cite>. <a href="https://doi.org/10.5281/zenodo.17182292">10.5281/zenodo.17182292</a></p>
+      </li>
+      <li>
+        <span class="year">2024</span>
+        <p>Abdumuxtorov S.X., Xasanov X.M., Islamov S.Y. Uzumning «Baraka» yangi navini yaratilishi, botanik tasnifi va agrobiologik xususiyatlari. <a href="https://doi.org/10.5281/zenodo.14022543">10.5281/zenodo.14022543</a></p>
+      </li>
+      <li>
+        <span class="year">2024</span>
+        <p>Ҳасанов Ҳ.М., Бахадиров У.Ш. Местные сорта яблони Узбекистана. <a href="https://doi.org/10.5281/zenodo.13885010">10.5281/zenodo.13885010</a></p>
+      </li>
+      <li>
+        <span class="year">2024</span>
+        <p>Зияев З.М., Хасанов Х.М., Расулов М.Б., Абдуллаев Д.М. Ўзбекистон Миллий генбанкидаги кунжут (<i>Sesamum indicum</i> L.) генетик ресурсларини ўрганиш. <a href="https://doi.org/10.5281/zenodo.13859633">10.5281/zenodo.13859633</a></p>
+      </li>
+      <li>
+        <span class="year">2024</span>
+        <p>Turaev O.S., Abdirahimova S.Sh., Erjigitov D.Sh., Dolimov A.A., Khasanov Kh.M., Ziyaev Z.M. Harnessing CRISPR/Cas9 for enhanced abiotic stress tolerance in crops: future research directions. <cite>Биотехнология в растениеводстве, животноводстве и сельскохозяйственной микробиологии</cite>. <a href="https://doi.org/10.48397/m0531-5014-4569-x">10.48397/m0531-5014-4569-x</a></p>
+      </li>
+    </ul>
+    <p style="margin-top:1.5rem"><a href="https://orcid.org/0000-0002-8482-5979"><span class="uz">Нашрларнинг тўлиқ рўйхати: ORCID</span><span class="en">Full list of publications: ORCID</span><span class="ru" lang="ru">Полный список публикаций: ORCID</span></a></p>
+  </section>
+
+  <!-- ===== ТАРЖИМАИ ҲОЛ ===== -->
+  <section id="cv">
+    <h2><span class="uz">Таржимаи ҳол</span><span class="en">Curriculum vitae</span><span class="ru" lang="ru">Биография</span></h2>
+    <h3 class="sub"><span class="uz">Иш тажрибаси</span><span class="en">Experience</span><span class="ru" lang="ru">Опыт работы</span></h3>
+    <ul class="rows">
+      <li>
+        <span class="year">2025 – <span class="uz">ҳозир</span><span class="en">present</span><span class="ru" lang="ru">наст. время</span></span>
+        <p><span class="uz">Миллий генбанк бўлими мудири. Ўсимликлар генетик ресурслари илмий-тадқиқот институти</span><span class="en">Head of the National Genebank Department. Research Institute of Plant Genetic Resources</span><span class="ru" lang="ru">Заведующий отделом «Национальный генбанк». Научно-исследовательский институт генетических ресурсов растений</span></p>
+      </li>
+      <li>
+        <span class="year">2025 – <span class="uz">ҳозир</span><span class="en">present</span><span class="ru" lang="ru">наст. время</span></span>
+        <p><span class="uz">Лаборатория мудири, илмий ходим (ўриндош). Толали экинлар илмий-тадқиқот институти</span><span class="en">Head of Laboratory, Researcher (part-time). Research Institute of Fiber Crops</span><span class="ru" lang="ru">Заведующий лабораторией, научный сотрудник (по совместительству). Научно-исследовательский институт лубяных культур</span></p>
+      </li>
+      <li>
+        <span class="year">2022–2025</span>
+        <p><span class="uz">Илм-фан ва инновациялар бўйича директор ўринбосари, бўлим мудири. Ўсимликлар генетик ресурслари илмий-тадқиқот институти</span><span class="en">Deputy Director for Science and Innovation, Head of Department. Research Institute of Plant Genetic Resources</span><span class="ru" lang="ru">Заместитель директора по науке и инновациям, заведующий отделом. Научно-исследовательский институт генетических ресурсов растений</span></p>
+      </li>
+      <li>
+        <span class="year">2023–2024</span>
+        <p><span class="uz">Илмий ишлар бўйича директор ўринбосари. Мойли ва толали экинлар илмий-тажриба станцияси</span><span class="en">Deputy Director for Science. Scientific Experimental Station of Oilseed and Fiber Crops</span><span class="ru" lang="ru">Заместитель директора по науке. Научно-опытная станция масличных и лубяных культур</span></p>
+      </li>
+      <li>
+        <span class="year">2021–2024</span>
+        <p><span class="uz">Илмий ходим (ўриндош). ЎзР ФА Генетика ва ўсимликлар экспериментал биологияси институти</span><span class="en">Researcher (part-time). Institute of Genetics and Plant Experimental Biology, Academy of Sciences of Uzbekistan</span><span class="ru" lang="ru">Научный сотрудник (по совместительству). Институт генетики и экспериментальной биологии растений АН РУз</span></p>
+      </li>
+      <li>
+        <span class="year">2018–2022</span>
+        <p><span class="uz">Катта илмий ходим, Ўсимликлар стресс геномикаси лабораторияси. ЎзР ФА Геномика ва биоинформатика маркази</span><span class="en">Senior Researcher, Laboratory of Plant Stress Genomics. Center of Genomics and Bioinformatics, Academy of Sciences of Uzbekistan</span><span class="ru" lang="ru">Старший научный сотрудник, лаборатория геномики стресса растений. Центр геномики и биоинформатики АН РУз</span></p>
+      </li>
+      <li>
+        <span class="year">1992–2022</span>
+        <p><span class="uz">Кичик илмий ходим, илмий котиб, бўлим мудири, лойиҳа раҳбари. Ўсимликлар генетик ресурслари илмий-тадқиқот институти</span><span class="en">Junior Researcher, Scientific Secretary, Head of Department, Project Leader. Research Institute of Plant Genetic Resources</span><span class="ru" lang="ru">Младший научный сотрудник, учёный секретарь, заведующий отделом, руководитель проекта. Научно-исследовательский институт генетических ресурсов растений</span></p>
+      </li>
+    </ul>
+    <h3 class="sub"><span class="uz">Таълим</span><span class="en">Education</span><span class="ru" lang="ru">Образование</span></h3>
+    <ul class="rows">
+      <li>
+        <span class="year">1985–1992</span>
+        <p><span class="uz">Тошкент давлат аграр университети. Агрономия: мевачилик, сабзавотчилик ва узумчилик. Имтиёзли диплом</span><span class="en">Tashkent State Agrarian University. Agronomy: fruit and vegetable growing and viticulture. Graduated with honours</span><span class="ru" lang="ru">Ташкентский государственный аграрный университет. Агрономия: плодоовощеводство и виноградарство. Диплом с отличием</span></p>
+      </li>
+    </ul>
+    <h3 class="sub"><span class="uz">Халқаро ҳамкорлик</span><span class="en">International cooperation</span><span class="ru" lang="ru">Международное сотрудничество</span></h3>
+    <p><span class="uz">ФАО, ICARDA, Bioversity International, Crop Trust, Шпицберген жаҳон уруғ омбори, Вагенинген университети генбанки (Нидерландия), Н.И. Вавилов номидаги институт (ВИР), Жанубий Корея, Германия, Япония, Покистон ва Марказий Осиё генбанклари.</span><span class="en">FAO, ICARDA, Bioversity International, the Crop Trust, the Svalbard Global Seed Vault, the Wageningen University &amp; Research genebank (Netherlands), the N.I. Vavilov Institute (VIR), and genebanks in South Korea, Germany, Japan, Pakistan and Central Asia.</span><span class="ru" lang="ru">ФАО, ICARDA, Bioversity International, Crop Trust, Всемирное семенохранилище на Шпицбергене, генбанк Вагенингенского университета (Нидерланды), институт имени Н.И. Вавилова (ВИР), генбанки Южной Кореи, Германии, Японии, Пакистана и стран Центральной Азии.</span></p>
+    <h3 class="sub"><span class="uz">Тиллар</span><span class="en">Languages</span><span class="ru" lang="ru">Языки</span></h3>
+    <p><span class="uz">Ўзбек (она тили), рус (эркин), инглиз (илмий-касбий)</span><span class="en">Uzbek (native), Russian (fluent), English (academic and professional)</span><span class="ru" lang="ru">Узбекский (родной), русский (свободно), английский (научный и профессиональный)</span></p>
+  </section>
+
+  <!-- ===== АЛОҚА ===== -->
+  <section id="contact">
+    <h2><span class="uz">Алоқа</span><span class="en">Contact</span><span class="ru" lang="ru">Контакты</span></h2>
+    <ul class="rows">
+      <li>
+        <span class="year"><span class="uz">Электрон почта</span><span class="en">Email</span><span class="ru" lang="ru">Эл. почта</span></span>
+        <p><a href="mailto:hasanov.hamidullo@mail.ru">hasanov.hamidullo@mail.ru</a></p>
+      </li>
+      <li>
+        <span class="year">ORCID</span>
+        <p><a href="https://orcid.org/0000-0002-8482-5979">0000-0002-8482-5979</a></p>
+      </li>
+      <li>
+        <span class="year">Web of Science</span>
+        <p>OKT-1679-2025</p>
+      </li>
+      <li>
+        <span class="year">Science ID</span>
+        <p>FTV-0225-0010</p>
+      </li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 <span class="uz">Хамидулло Мухторович Хасанов</span><span class="en">Khamidullo M. Khasanov</span><span class="ru" lang="ru">Хамидулло Мухторович Хасанов</span></div>
+</footer>
+
+<script>
+/* Тил тугмалари. Танлов браузерда эслаб қолинади */
+(function () {
+  var buttons = document.querySelectorAll(".lang button");
+  var titles = {
+    "uz-Cyrl": "Хамидулло Хасанов | Ўсимликлар генетик ресурслари",
+    "en": "Khamidullo Khasanov | Plant Genetic Resources",
+    "ru": "Хамидулло Хасанов | Генетические ресурсы растений"
+  };
+  function setLang(lang) {
+    document.documentElement.lang = lang;
+    document.title = titles[lang];
+    buttons.forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
+    });
+    try { localStorage.setItem("lang", lang); } catch (e) {}
+  }
+  buttons.forEach(function (b) {
+    b.addEventListener("click", function () { setLang(b.dataset.lang); });
+  });
+  var saved = null;
+  try { saved = localStorage.getItem("lang"); } catch (e) {}
+  if (titles[saved]) setLang(saved);
+})();
+</script>
+</body>
+</html>
